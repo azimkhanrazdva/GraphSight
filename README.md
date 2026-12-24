@@ -1,5 +1,7 @@
 # GraphSight
 
+[![CI](https://github.com/azimkhanrazdva/GraphSight/actions/workflows/ci.yml/badge.svg)](https://github.com/azimkhanrazdva/GraphSight/actions/workflows/ci.yml)
+
 Self-Verifying Visual Diagram Intelligence
 
 GraphSight converts complex visual diagrams into verified, explainable, and queryable semantic graphs.
